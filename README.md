@@ -2,7 +2,11 @@
 
 These projects document my work in software design, testing, databases and machine learning at Southern New Hampshire University. I’ve kept the course identifiers so the source, written analysis and original assignments stay together.
 
-## Featured projects
+## Standalone editions
+
+[Animal rescue analytics](https://github.com/MarcusBullock22/animal-rescue-analytics) · [Deep Q-learning maze](https://github.com/MarcusBullock22/deep-q-learning-maze)
+
+## Original submissions
 
 - [Search and rescue dashboard](CS-340/Marcus_Bullock_Project2_CS340) — Explore animal shelter records in MongoDB using an interactive Python dashboard.
 - [Treasure maze agent](CS-370/Bullock_Marcus_ProjectTwo) — Train and evaluate a deep Q-learning agent in a maze.
