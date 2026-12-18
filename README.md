@@ -1,5 +1,18 @@
-# SNHU
+# Computer science coursework · SNHU
 
-Each Folder contains all of my classwork for each CS course I have taken at SNHU. These are all of my accumulated skills and code I have been working on to build experience. Each course folder also has a READ ME file explaining what our main goal was for the class and what our final project was. 
+These projects document my work in software design, testing, databases and machine learning at Southern New Hampshire University. I’ve kept the course identifiers so the source, written analysis and original assignments stay together.
 
+## Featured projects
 
+- [Search and rescue dashboard](CS-340/Marcus_Bullock_Project2_CS340) — Explore animal shelter records in MongoDB using an interactive Python dashboard.
+- [Treasure maze agent](CS-370/Bullock_Marcus_ProjectTwo) — Train and evaluate a deep Q-learning agent in a maze.
+- [Android application](CS-360/Marcus_Bullock_androidinto) — Browse the mobile project and implementation files.
+
+## Course index
+
+| Area | Coursework |
+| --- | --- |
+| Design and delivery | [CS 230](CS-230) · [CS 250](CS-250) · [CS 255](CS-255) |
+| Algorithms and testing | [CS 260](CS-260) · [CS 320](CS-320) |
+| Databases and intelligent systems | [CS 340](CS-340) · [CS 370](CS-370) |
+| Embedded, mobile and web | [CS 350](CS-350) · [CS 360](CS-360) · [CS 465](CS-465) · [CS 470](CS-470) |
