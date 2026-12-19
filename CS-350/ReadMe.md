@@ -1,1 +1,9 @@
-Artemis financial needed a viable encryption for their clientelle as they are a financial institution covering for retireees. I think using the correct algorythm and has was vital for performance cost and speed. I think implemented this well with my algorythm. I really liked the vulnerability assessment and how well in depth it went on what to improve. Using the assesment in the future will be beneficial to see what areas of my code are lacking support. I believe my knowledge of encryption and how I went about testing vulnerabilities will be vital for future employers who need someone with this expertise to encrypt their secure data. The knowledge on the proper encryption technique is vital to save run time and the company money.
+# CS 350 · Artemis Financial assessment
+
+This archived report discusses software security requirements for a financial services application.
+
+## Project format
+
+The Word document contains the analysis. No executable project is included here.
+
+[Original course reflection](reflection.md)

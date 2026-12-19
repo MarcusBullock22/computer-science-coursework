@@ -1,22 +1,9 @@
+# CS 360 · Android weight tracker
 
-Briefly summarize the requirements and goals of the app you developed. What user needs was this app designed to address?
-I was to create a weight loss application that stored users weight and information
+The project explores a mobile interface for tracking weight and personal goals.
 
-What screens and features were necessary to support user needs and produce a user-centered UI for the app? How did your UI designs keep users in mind? Why were your designs successful?
+## Project format
 
-I had to create a system that displayed users information, users weight tracking on a graph, and then the users weight goal.
+[Android Studio project](Marcus_Bullock_androidinto) contains the Gradle build. Android Studio runs the app module on an emulator or connected device with a compatible Android SDK and Gradle toolchain.
 
-How did you approach the process of coding your app? What techniques or strategies did you use? How could those be applied in the future?
-
-A lot of the UI based steps were beneficial for me to learn especialy color coding for a sleek design.
-
-How did you test to ensure your code was functional? Why is this process important and what did it reveal?
-
-I would debug my code religiously to verify there were no issues when running the app.
-
-Considering the full app design and development process, from initial planning to finalization, where did you have to innovate to overcome a challenge?
- A lot of my inovation came from the design itself, I wanted it to stand out compared to other clunky applications I had seen.
-
-
-In what specific component from your mobile app were you particularly successful in demonstrating your knowledge, skills, and experience?
-I believe my code looks great and functional as it's easy to read and you can understand the flow I took.
+[Original course reflection](reflection.md)

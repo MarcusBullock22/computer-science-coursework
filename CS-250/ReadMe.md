@@ -1,4 +1,9 @@
-CS-250 Software Development Lifecycle
+# CS 250 · Software development lifecycle
 
-In this course we learned about the full development lifecycle software goes through. In doing so, we learned about how each person has certain jobs they must do 
-and the importance of working together. In my final project, we were asked to submit a final retro on everything we've learned when role playing as each member of a scrum team.
+The retrospective examines team roles, handoffs and delivery across the software development lifecycle.
+
+## Project format
+
+The Word document is the course deliverable. It has no executable component.
+
+[Original course reflection](reflection.md)
